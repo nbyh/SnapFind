@@ -120,7 +120,7 @@
       <Border Grid.Row="0" Classes="card" Padding="14,12" Margin="0,0,0,10">
         <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="10">
           <TextBox Grid.Column="0" Name="QueryBox"
-                   Text="{Binding Query, Mode=TwoWay}"
+                   Text="{Binding Query, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
                    KeyDown="OnQueryKeyDown"
                    FontSize="15" MinHeight="38" VerticalContentAlignment="Center"
                    CornerRadius="8"
@@ -179,7 +179,7 @@
             <StackPanel Orientation="Horizontal" Spacing="6" IsVisible="{Binding PathFilterOpen}">
               <TextBlock Text="限定路径" Classes="caption" VerticalAlignment="Center" />
               <TextBox Width="300" MinHeight="30" FontSize="13"
-                       Text="{Binding PathFilter, Mode=TwoWay}"
+                       Text="{Binding PathFilter, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
                        Watermark="例如 D:\docs（留空 = 不限）" />
               <TextBlock Text="只搜索该目录及其子目录" Classes="caption" VerticalAlignment="Center" />
             </StackPanel>
